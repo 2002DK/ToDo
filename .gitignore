@@ -1,0 +1,4 @@
+out/
+jdk/
+tasks.json
+.claude/
